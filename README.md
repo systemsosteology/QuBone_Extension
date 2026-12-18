@@ -64,7 +64,6 @@ Stay tuned. 😎
 - Mineral Apposition Rate (MAR)
 - Osteoid Perimeter
 - Trabecular Thickness
-- Trabecular Separation
 - Classical Bone Histomorphometry Parameters
 - Fast object-based analysis
 - Whole-slide image support
