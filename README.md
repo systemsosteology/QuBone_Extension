@@ -14,7 +14,7 @@
 
 ### *The open-source bone histomorphometry toolbox for QuPath*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&center=true&vCenter=true&width=700&lines=Measure+Bone+Like+a+Pro.;Osteoid+Width+%7C+Wall+Width+%7C+MAR.;Trabecular+Thickness+%7C+Separation.;Built+for+Researchers.;Open+Source.+Open+Science." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&center=true&vCenter=true&width=700&lines=Measure+Bone+Like+a+Pro.;Osteoid+Width+%7C+Wall+Width+%7C+MAR.;Trabecular+Thickness.;Built+for+Researchers.;Open+Source.+Open+Science." />
 
 <br>
 
